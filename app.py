@@ -5,7 +5,7 @@ import requests
 from datetime import datetime, timezone
 
 st.set_page_config(page_title="Crypto Profit AI 2.0", page_icon="₿", layout="wide")
-API="https://api.binance.com"
+API="https://data-api.binance.vision"
 SYMBOL="BTCUSDT"
 
 st.title("₿ Crypto Profit AI")
